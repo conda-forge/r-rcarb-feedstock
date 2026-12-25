@@ -3,7 +3,7 @@
 
 package:
   name: r-rcarb
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f57e5a5ca2066f560bd14428fbb95fbd183ec93ef1f1ff223e18ddc579ef2a9b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
